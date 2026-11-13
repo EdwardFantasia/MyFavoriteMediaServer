@@ -72,7 +72,7 @@ public class IgdbController {
         }
     }
 
-    //TODO: include POST with a custom search
+    //TODO: include POST with a filtered search (ex. only games within a certain score range, only games rated E-T, etc.)
 
     @GetMapping("/api/greet")
     public String greetUser(@RequestParam(value = "name", defaultValue = "Guest") String name) {
